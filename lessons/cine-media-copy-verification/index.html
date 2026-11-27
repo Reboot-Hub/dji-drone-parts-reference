@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verificar una copia de video por su huella digital | Reboot Hub</title>
+  <meta name="description" content="Práctica en español para verificar copias de video con SHA-256. Incluye archivos de muestra, una herramienta de Python y respuestas explicadas.">
+  <link rel="canonical" href="https://reboot-hub.github.io/dji-drone-parts-reference/lessons/cine-media-copy-verification/">
+  <link rel="stylesheet" href="../catalogue-evidence-lab-20261016/lesson.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Verificar una copia de video por su huella digital</h1>
+    <p class="meta">Práctica de 15 minutos de Reboot Hub · Python 3.9 o posterior</p>
+    <p>Tras exportar un video de un DJI Mavic 3 Cine, ¿cómo compruebas si la copia conserva los mismos bytes? Practica con tres archivos de texto inventados. Puedes completar el ejercicio sin dron y sin instalar paquetes de Python.</p>
+    <p><a href="cine-media-copy-exercise.zip" download>Descargar guía, programa y muestras (ZIP)</a></p>
+
+    <h2>Comparar dos archivos</h2>
+    <p>DJI documenta un SSD interno de 1 TB en el Mavic 3 Cine y recomienda su cable de datos USB-C de 10 Gbps para exportar. Si el clip todavía está disponible en el dron, registra qué sucede durante la transferencia antes de investigar las causas. En este ejercicio, los archivos ya están en la computadora.</p>
+    <p>SHA-256 calcula una huella a partir de los bytes del archivo. El programa abre cada archivo en modo de lectura y calcula la huella por bloques, así que también sirve para clips grandes.</p>
+    <ol>
+      <li>Descomprime el ZIP y abre una terminal en la carpeta que contiene <code>verify_copy.py</code>. En Windows, puedes usar <code>py -3</code> en lugar de <code>python</code>.</li>
+      <li>Ejecuta los tres comandos por separado. Anota el tamaño y la huella de cada archivo que el programa pudo leer.</li>
+      <li>Escribe dos frases para el registro de entrega. Indica qué comprobaste y qué prueba queda pendiente.</li>
+    </ol>
+    <pre><code>python verify_copy.py origen.txt copia.txt
+python verify_copy.py origen.txt alterada.txt
+python verify_copy.py origen.txt ausente.txt</code></pre>
+
+    <h2>Revisar las observaciones</h2>
+    <details>
+      <summary>Origen y copia</summary>
+      <p>Mismo tamaño y misma huella. Puedes registrar que verificaste que la copia conserva los bytes del archivo de origen.</p>
+    </details>
+    <details>
+      <summary>Origen y archivo alterado</summary>
+      <p>Mismo tamaño y huellas distintas. Conserva ambos archivos y registra la discrepancia. La prueba no identifica cuándo cambiaron los bytes.</p>
+    </details>
+    <details>
+      <summary>Origen y archivo ausente</summary>
+      <p>Falta la copia. Registra «Copia sin verificar» y localiza el archivo antes de repetir la prueba.</p>
+    </details>
+    <p>La huella cubre los dos archivos comparados. Reproduce la copia para comprobar que se abre y usa un inventario de origen para averiguar si se exportaron todos los clips. Un archivo que ya estaba dañado puede coincidir con su copia. Una discrepancia por sí sola tampoco identifica el componente que falló.</p>
+
+    <h2>Fuentes del caso</h2>
+    <ul>
+      <li><a href="https://www.dji.com/support/product/mavic-3">DJI Mavic 3, especificaciones y ayuda de exportación</a></li>
+      <li><a href="https://reboot-hub.com/es/pages/wiki-dji-mavic-3-cine-ssd-adaptive-board-module">Drone Wiki de Reboot Hub, guía del SSD y la placa adaptadora</a></li>
+    </ul>
+    <footer>
+      <p>Texto, ejercicio y muestras originales © 2026 Reboot Hub, proveedor independiente de reparación. Licencia <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Las referencias enlazadas conservan sus propios términos.</p>
+    </footer>
+  </main>
+</body>
+</html>
