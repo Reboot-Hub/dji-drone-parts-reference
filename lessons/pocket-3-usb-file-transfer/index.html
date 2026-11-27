@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DJI Osmo Pocket 3 USB File Transfer: An Evidence Worksheet</title>
+  <meta name="description" content="Three exercises on preserving footage and distinguishing camera mode, a USB connection fault, and a microSD read problem.">
+  <link rel="canonical" href="https://reboot-hub.github.io/dji-drone-parts-reference/lessons/pocket-3-usb-file-transfer/">
+  <link rel="stylesheet" href="../catalogue-evidence-lab-20261016/lesson.css">
+</head>
+<body>
+  <main class="page">
+    <h1>When an Osmo Pocket 3 does not appear on a computer</h1>
+    <p class="meta">A 20-minute electronics troubleshooting worksheet by Reboot Hub</p>
+    <p>Practice preserving the footage before isolating a camera mode, cable, computer port or card problem. You can complete this worksheet without a camera or computer. All three scenarios are fictional.</p>
+    <aside class="panel" aria-label="Protect the footage">
+      <p><strong>Protect the footage first.</strong> If the computer asks to format the card, cancel. Avoid writing new files, resetting the camera or running repair utilities on a card containing the only copy. If the camera is wet, unusually hot, visibly damaged or smells burnt, disconnect it and seek service before further power tests.</p>
+    </aside>
+    <h2>Build a controlled comparison</h2>
+    <ol>
+      <li>Check the label for <strong>Osmo Pocket 3</strong>. Record your computer's operating system and camera firmware if available. Check whether the clips play on the camera and whether the computer detects anything when connected.</li>
+      <li>With the camera on, connect directly to the computer using a known data-capable USB-C cable. Approve the camera's connection prompt and select <strong>File Transfer</strong> if offered. If you selected Webcam, disconnect and reconnect to choose the transfer mode.</li>
+      <li>If the prompt never appears, change one thing at a time. Restart the camera, then try a different data cable and then a different direct port. Record whether the prompt appeared and whether files opened. Before unplugging a mounted device, eject it in the operating system.</li>
+      <li>If footage is urgent, power off the camera and try the microSD card in a compatible reader. Copy files to another drive and play a copied clip. If the card asks to be formatted or repeatedly disappears, stop and preserve it for data recovery. Use a separate blank supported card for any later device test.</li>
+    </ol>
+    <h2>Practice scenarios</h2>
+    <article>
+      <h3>A. The camera charges, but no connection prompt appears</h3>
+      <p>Clips play on the camera. The first cable came with a power bank. A data cable borrowed from a working external drive triggers the prompt on the same computer port.</p>
+      <p><strong>Question.</strong> Which observation changes the working diagnosis? Which part should you avoid declaring defective?</p>
+      <details><summary>Answer</summary><p>The prompt appeared after only the cable changed, so the first cable or its contact is the current suspect. Replacing the camera port would be premature. Confirm file transfer by copying and playing a clip.</p></details>
+    </article>
+    <article>
+      <h3>B. The computer can record from the camera, but cannot see its files</h3>
+      <p>The device shows up as a webcam after you selected Webcam. The original footage plays on the camera.</p>
+      <p><strong>Question.</strong> What do you test next? What has the webcam result already established?</p>
+      <details><summary>Answer</summary><p>Reconnect and choose File Transfer. Webcam mode already demonstrated a working data path in one mode. You still have to confirm the computer can read the card in File Transfer mode.</p></details>
+    </article>
+    <article>
+      <h3>C. Both connection methods ask to format the card</h3>
+      <p>The computer prompts to format the card through the camera and also through a compatible reader. This card holds your only copy of the shoot.</p>
+      <p><strong>Question.</strong> What action protects the evidence? Which conclusion about the camera remains unsupported?</p>
+      <details><summary>Answer</summary><p>Cancel both prompts, keep the card unmodified and consider data recovery. Check the shared card or its file system first. The two prompts provide insufficient evidence to call the camera USB port faulty.</p></details>
+    </article>
+    <h2>Write an evidence handoff</h2>
+    <p>For one scenario, record the starting symptom, the single change, what you observed and the next low-risk test. Keep observations separate from suspected causes. If the recordings were copied, write down how you confirmed the copies played.</p>
+    <h2>References</h2>
+    <ul>
+      <li><a href="https://repair.dji.com/help/content?customId=01700009294&amp;lang=en&amp;paperDocType=ARTICLE&amp;re=US&amp;spaceId=17">DJI support for Osmo devices unrecognized by a computer</a></li>
+      <li><a href="https://www.dji.com/support/product/osmo-pocket-3">DJI Osmo Pocket 3 product support</a></li>
+      <li><a href="https://reboot-hub.com/blogs/support-learning/dji-pocket-3-repair-guide">Reboot Hub guide to documenting Pocket 3 USB-C, gimbal and camera symptoms</a></li>
+    </ul>
+    <footer>
+      <p>Original lesson and scenarios © 2026 Reboot Hub, an independent repair provider. Licensed <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The license covers this worksheet and excludes linked material.</p>
+    </footer>
+  </main>
+</body>
+</html>
