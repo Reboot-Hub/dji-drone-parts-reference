@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A printable worksheet to compare two written drone repair quotes, including diagnosis, parts, charges and out-of-scope work.">
+  <link rel="canonical" href="https://reboot-hub.github.io/dji-drone-parts-reference/worksheets/drone-repair-quote-comparison-20261127/">
+  <title>Drone Repair Quote Comparison Worksheet | Reboot Hub</title>
+  <style>
+    :root { color-scheme: light; font: 16px/1.5 system-ui, sans-serif; color: #192426; background: #f4f7f5; }
+    body { margin: 0; }
+    main { box-sizing: border-box; max-width: 54rem; margin: 1.75rem auto; padding: clamp(1rem, 4vw, 2rem); background: #fff; }
+    h1 { font-size: clamp(1.7rem, 4.8vw, 2.55rem); line-height: 1.12; margin: 0; letter-spacing: -.035em; }
+    h2 { font-size: 1.05rem; margin: 1.4rem 0 .35rem; }
+    p { margin: .5rem 0; }
+    .intro { max-width: 66ch; margin-bottom: 1rem; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; min-width: 34rem; border-collapse: collapse; }
+    th, td { text-align: left; vertical-align: top; padding: .55rem; border: 1px solid #a5b5b0; }
+    thead th { background: #eaf2ee; }
+    tbody th { width: 41%; font-weight: 650; }
+    td { width: 29.5%; }
+    tbody th span { display: block; font-size: .87em; font-weight: 400; color: #344844; }
+    table textarea { box-sizing: border-box; min-height: 2.1rem; width: 100%; border: 0; resize: vertical; font: inherit; background: transparent; }
+    .line { box-sizing: border-box; width: 100%; min-height: 2rem; border: 0; border-bottom: 1px solid #82978f; background: transparent; font: inherit; }
+    textarea:focus-visible, .line:focus-visible { outline: 2px solid #2d7263; outline-offset: 2px; }
+    .decision { border-left: .25rem solid #327a68; padding-left: .7rem; }
+    button { border: 1px solid #265e52; border-radius: .25rem; background: #265e52; color: #fff; font: inherit; padding: .36rem .82rem; cursor: pointer; }
+    a { color: #245f54; }
+    footer { margin-top: 1rem; font-size: .88rem; color: #344844; }
+    @media (max-width: 40rem) { main { margin: 0; } }
+    @page { size: A4; margin: 12mm; }
+    @media print {
+      :root { font-size: 12px; background: white; }
+      main { margin: 0; padding: 0; max-width: none; }
+      button { display: none; }
+      .table-wrap { overflow: visible; }
+      table { min-width: 0; }
+      tr { break-inside: avoid; }
+      table textarea { resize: none; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Drone Repair Quote Comparison</h1>
+    <p class="intro">Compare two written quotes for the same drone and reported fault. Copy what each provider confirms. Mark missing details as <strong>Unconfirmed</strong>.</p>
+    <button type="button" onclick="window.print()">Print worksheet</button>
+
+    <h2>Device and reported fault</h2>
+    <label for="device">Exact model, symptoms, and any damage reported</label>
+    <input id="device" class="line" type="text" autocomplete="off">
+
+    <h2 id="quote-checks">Quote checks</h2>
+    <div class="table-wrap" role="region" aria-labelledby="quote-checks" tabindex="0">
+      <table aria-labelledby="quote-checks">
+        <thead>
+          <tr><th scope="col">What to compare</th><th scope="col" id="quote-a">Quote A</th><th scope="col" id="quote-b">Quote B</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row" id="issuer">Provider and quote date</th><td><textarea rows="1" aria-labelledby="quote-a issuer"></textarea></td><td><textarea rows="1" aria-labelledby="quote-b issuer"></textarea></td></tr>
+          <tr><th scope="row" id="diagnosis">Diagnosis and scope<span>Confirmed fault, proposed work, and pending tests</span></th><td><textarea rows="2" aria-labelledby="quote-a diagnosis"></textarea></td><td><textarea rows="2" aria-labelledby="quote-b diagnosis"></textarea></td></tr>
+          <tr><th scope="row" id="parts">Parts and condition<span>Named component, revision, and stated condition</span></th><td><textarea rows="2" aria-labelledby="quote-a parts"></textarea></td><td><textarea rows="2" aria-labelledby="quote-b parts"></textarea></td></tr>
+          <tr><th scope="row" id="fees">Included charges<span>Inspection, parts, labor, tax, and shipping</span></th><td><textarea rows="2" aria-labelledby="quote-a fees"></textarea></td><td><textarea rows="2" aria-labelledby="quote-b fees"></textarea></td></tr>
+          <tr><th scope="row" id="total">Written total and currency<span>Record whether the amount is fixed or estimated</span></th><td><textarea rows="2" aria-labelledby="quote-a total"></textarea></td><td><textarea rows="2" aria-labelledby="quote-b total"></textarea></td></tr>
+          <tr><th scope="row" id="changes">Changes and exclusions<span>Approval for extra work and fees if you decline</span></th><td><textarea rows="2" aria-labelledby="quote-a changes"></textarea></td><td><textarea rows="2" aria-labelledby="quote-b changes"></textarea></td></tr>
+          <tr><th scope="row" id="finish">Final checks and service terms<span>Documented tests, return timing, and repair coverage</span></th><td><textarea rows="2" aria-labelledby="quote-a finish"></textarea></td><td><textarea rows="2" aria-labelledby="quote-b finish"></textarea></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Before approving</h2>
+    <p class="decision">If one quote leaves out a required test, part, or charge, ask for a revised written total before comparing prices. Use the same currency and the same included work for both quotes.</p>
+    <label for="question">Question to resolve before choosing a quote</label>
+    <input id="question" class="line" type="text" autocomplete="off">
+
+    <footer>Published by Reboot Hub on 27 November 2026. Reference <a href="https://reboot-hub.com/blogs/support-learning/repair-cost-database">DJI drone repair cost guide</a>.</footer>
+  </main>
+</body>
+</html>
