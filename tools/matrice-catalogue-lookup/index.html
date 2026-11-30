@@ -7,9 +7,9 @@
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://reboot-hub.github.io/dji-drone-parts-reference/tools/matrice-catalogue-lookup/">
   <title>DJI Matrice Parts Catalogue Lookup | Reboot Hub</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261130-model-labels">
   <script defer src="catalogue.js"></script>
-  <script defer src="lookup.js"></script>
+  <script defer src="lookup.js?v=20261130-model-labels"></script>
 </head>
 <body>
   <a class="skip-link" href="#lookup">Skip to catalogue lookup</a>
@@ -38,6 +38,10 @@
           </select>
         </div>
         <button type="reset" id="reset-filters">Clear filters</button>
+        <label class="model-option">
+          <input id="include-shared-models" type="checkbox" disabled>
+          Include other labels that name the selected model
+        </label>
       </form>
       <div class="control-bar">
         <p id="result-count" role="status" aria-live="polite"></p>

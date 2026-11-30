@@ -2,6 +2,7 @@
 
 const search = document.querySelector("#search");
 const model = document.querySelector("#model");
+const includeSharedModels = document.querySelector("#include-shared-models");
 const filters = document.querySelector("#filters");
 const results = document.querySelector("#results");
 const count = document.querySelector("#result-count");
@@ -19,12 +20,19 @@ for (const label of labels) {
 function matchingListings() {
   const terms = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const label = model.value === "__unparsed" ? "" : model.value;
+  const includeOtherLabels = includeSharedModels?.checked && !includeSharedModels.disabled;
   return listings.filter(row =>
-    (!model.value || row.label === label) && terms.every(term => row.searchable.includes(term))
+    (!model.value || row.label === label ||
+      (includeOtherLabels && row.label.replace(/ Series$/, "").split(/\s*\/\s*/).includes(label))) &&
+    terms.every(term => row.searchable.includes(term))
   );
 }
 
 function render() {
+  if (includeSharedModels) {
+    includeSharedModels.disabled = !/^\d+[A-Z]*$/.test(model.value);
+    if (includeSharedModels.disabled) includeSharedModels.checked = false;
+  }
   const matches = matchingListings();
   const rows = document.createDocumentFragment();
   for (const row of matches) {
@@ -70,4 +78,5 @@ filters.addEventListener("submit", event => event.preventDefault());
 filters.addEventListener("reset", () => requestAnimationFrame(render));
 search.addEventListener("input", render);
 model.addEventListener("change", render);
+includeSharedModels?.addEventListener("change", render);
 render();
