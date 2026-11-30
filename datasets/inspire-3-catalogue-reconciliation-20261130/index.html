@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DJI Inspire 3 Catalogue Reconciliation | Reboot Hub</title>
+  <meta name="description" content="A dated 57-row CSV and worked example for comparing a DJI Inspire 3 collection with a storefront model filter.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://reboot-hub.github.io/dji-drone-parts-reference/datasets/inspire-3-catalogue-reconciliation-20261130/">
+  <style>
+    body { margin: 0; color: #151515; font-family: Arial, Helvetica, sans-serif; line-height: 1.6; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 20px 56px; }
+    h1 { font-size: clamp(29px, 5vw, 46px); line-height: 1.15; }
+    a { color: #a51625; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #d9dde3; padding: 8px 12px; text-align: left; }
+    thead { background: #f5f6f7; }
+    code { overflow-wrap: anywhere; }
+    pre { overflow-x: auto; padding: 12px; background: #f5f6f7; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Breadcrumb"><a href="../../">DJI Drone Parts Reference</a></nav>
+    <h1>DJI Inspire 3 catalogue reconciliation</h1>
+    <p>On 30 November 2026 in Hong Kong, the dedicated Inspire 3 parts collection displayed 57 listings. Applying the Inspire 3 model filter to the series collection displayed 56. Matching product paths identifies exactly which listing was absent from the filtered view.</p>
+    <p><a href="membership.csv">Open the 57-row CSV</a></p>
+
+    <h2>Observed counts</h2>
+    <table>
+      <thead><tr><th scope="col">View</th><th scope="col">Page counts</th><th scope="col">Unique paths</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Inspire 3 dedicated collection</th><td>48 + 9</td><td>57</td></tr>
+        <tr><th scope="row">Inspire 3 filter on the series collection</th><td>48 + 8</td><td>56</td></tr>
+      </tbody>
+    </table>
+    <p>Fifty-six paths appeared in both views. The dedicated collection alone included the <a href="https://reboot-hub.com/products/dji-inspire-3-gimbal-rubber-dampers-3-pack-oem-pulled">DJI Inspire 3 gimbal rubber dampers, three-pack</a>. The filtered view had no additional paths.</p>
+
+    <h2>Reproduce the comparison</h2>
+    <p>The CSV has one row per distinct URL path observed in either view. A value of <code>1</code> means the path was visible in that view and <code>0</code> means it was absent from that capture. Save the CSV next to this example and run it with Python 3.</p>
+    <pre><code>import csv
+
+with open("membership.csv", encoding="utf-8", newline="") as file:
+    rows = list(csv.DictReader(file))
+
+dedicated = {row["product_path"] for row in rows
+             if row["in_dedicated_collection"] == "1"}
+filtered = {row["product_path"] for row in rows
+            if row["in_parent_model_filter"] == "1"}
+
+print(len(dedicated), len(filtered), len(dedicated &amp; filtered))
+print("Only in dedicated collection:", sorted(dedicated - filtered))
+print("Only in parent filter:", sorted(filtered - dedicated))</code></pre>
+    <p>The first line is <code>57 56 56</code>. Try changing a row that appears in both views to appear only in the filter, then compare the set differences. Comparing totals alone would hide some possible substitutions.</p>
+
+    <h2>Sources and scope</h2>
+    <p>Reboot Hub captured the visible product anchors on both result pages in each view, then compared URL paths without query parameters. The unfiltered Inspire series collection had 78 listings and covered multiple Inspire models. The exported rows represent the two Inspire 3 views above.</p>
+    <ul>
+      <li><a href="https://reboot-hub.com/collections/dji-inspire-3-parts">Dedicated DJI Inspire 3 parts collection</a></li>
+      <li><a href="https://reboot-hub.com/collections/dji-inspire-series-spare-parts?filter.p.m.custom.dji_model=Inspire+3&amp;sort_by=best-selling">Inspire 3 filter in the DJI Inspire series collection</a></li>
+    </ul>
+    <p>The live collections may change. This capture measures displayed listings and leaves stock quantities, part fit and the underlying cause of the difference outside its scope.</p>
+    <p>Reboot Hub’s original comparison and membership table are licensed under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Linked pages and trademarks retain their existing rights.</p>
+  </main>
+</body>
+</html>
