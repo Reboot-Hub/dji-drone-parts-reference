@@ -7,6 +7,7 @@ const filters = document.querySelector("#filters");
 const results = document.querySelector("#results");
 const count = document.querySelector("#result-count");
 const download = document.querySelector("#download");
+const shareFilters = document.querySelector("#share-filters");
 
 const collator = new Intl.Collator("en", { numeric: true });
 const listings = MATRICE_CATALOGUE.map(([title, label, url]) => ({
@@ -15,6 +16,16 @@ const listings = MATRICE_CATALOGUE.map(([title, label, url]) => ({
 const labels = [...new Set(listings.map(row => row.label).filter(Boolean))].sort(collator.compare);
 for (const label of labels) {
   model.add(new Option(label, label));
+}
+
+const preset = new URLSearchParams(window.location.search);
+const presetModel = preset.get("model");
+if (presetModel === "__unparsed" || labels.includes(presetModel)) {
+  model.value = presetModel;
+}
+search.value = preset.get("q") ?? "";
+if (includeSharedModels) {
+  includeSharedModels.checked = preset.get("shared") === "1";
 }
 
 function matchingListings() {
@@ -57,6 +68,15 @@ function render() {
   results.replaceChildren(rows);
   count.textContent = matches.length + " of " + listings.length + " listings";
   download.disabled = !matches.length;
+
+  if (shareFilters) {
+    const shareUrl = new URL(window.location.pathname, window.location.origin);
+    if (model.value) shareUrl.searchParams.set("model", model.value);
+    if (includeSharedModels?.checked) shareUrl.searchParams.set("shared", "1");
+    if (search.value.trim()) shareUrl.searchParams.set("q", search.value.trim());
+    shareFilters.href = shareUrl;
+    shareFilters.hidden = false;
+  }
 }
 
 function csvCell(value) {

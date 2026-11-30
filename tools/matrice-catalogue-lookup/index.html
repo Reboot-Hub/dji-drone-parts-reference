@@ -9,7 +9,7 @@
   <title>DJI Matrice Parts Catalogue Lookup | Reboot Hub</title>
   <link rel="stylesheet" href="styles.css?v=20261130-model-labels">
   <script defer src="catalogue.js"></script>
-  <script defer src="lookup.js?v=20261130-model-labels"></script>
+  <script defer src="lookup.js?v=20261130-share-filters"></script>
 </head>
 <body>
   <a class="skip-link" href="#lookup">Skip to catalogue lookup</a>
@@ -46,6 +46,7 @@
       <div class="control-bar">
         <p id="result-count" role="status" aria-live="polite"></p>
         <button type="button" id="download">Download matching rows</button>
+        <a id="share-filters" href="./" hidden>Link to these results</a>
       </div>
       <div class="table-wrap" role="region" tabindex="0" aria-label="Matching parts listings">
         <table>
