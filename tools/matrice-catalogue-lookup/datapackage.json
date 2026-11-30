@@ -1,0 +1,92 @@
+{
+  "profile": "tabular-data-package",
+  "name": "dji-matrice-parts-catalogue-2026-11-30",
+  "title": "DJI Matrice Parts Catalogue - November 2026",
+  "homepage": "https://reboot-hub.github.io/dji-drone-parts-reference/tools/matrice-catalogue-lookup/",
+  "description": "321 unique public product URLs and the matching original title wording observed in the Reboot Hub Matrice parts catalogue on 30 November 2026. Title labels describe the source wording. Use the product listing and applicable manufacturer documentation to check fit.",
+  "created": "2026-11-30T13:54:26+08:00",
+  "sources": [
+    {
+      "title": "Reboot Hub DJI Matrice Series Spare Parts",
+      "path": "https://reboot-hub.com/collections/matrice-series-spare-parts"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "resources": [
+    {
+      "name": "matrice-listings",
+      "path": "matrice_enterprise_catalogue_20261130.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 89369,
+      "schema": {
+        "fields": [
+          {
+            "name": "exact_title",
+            "type": "string",
+            "description": "Exact seller title at capture.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "title_model_label",
+            "type": "string",
+            "description": "Leading readable model wording. Blank when the title needs manual interpretation."
+          },
+          {
+            "name": "product_url",
+            "type": "string",
+            "format": "uri",
+            "description": "Public URL identifying one distinct product listing.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "source_page_url",
+            "type": "string",
+            "format": "uri",
+            "description": "Public collection JSON page from which this row was recorded.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "observed_on_hkt",
+            "type": "date",
+            "description": "Capture calendar date in Hong Kong.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "label_type",
+            "type": "string",
+            "description": "How the leading model label was read.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "single_label",
+                "slash_delimited",
+                "unparsed"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "product_url"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}
