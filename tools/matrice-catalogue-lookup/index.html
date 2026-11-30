@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search 321 dated DJI Matrice parts listings by exact model label and component title, and export selected results for an enquiry.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://reboot-hub.github.io/dji-drone-parts-reference/tools/matrice-catalogue-lookup/">
+  <title>DJI Matrice Parts Catalogue Lookup | Reboot Hub</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="catalogue.js"></script>
+  <script defer src="lookup.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#lookup">Skip to catalogue lookup</a>
+  <header class="brand-bar"><a href="../../">Reboot Hub Parts Reference</a></header>
+  <main id="lookup">
+    <h1>DJI Matrice Parts Catalogue Lookup</h1>
+    <p class="intro">Find matching titles in Reboot Hub’s 30 November 2026 catalogue snapshot. Check the full product page and manufacturer documentation before choosing a replacement.</p>
+    <p class="sources">
+      <a href="https://reboot-hub.com/collections/matrice-series-spare-parts">Current Matrice collection</a>
+      <a href="https://www.kaggle.com/datasets/reboothub/dji-matrice-parts-catalogue-november-2026">Download the original dataset</a>
+    </p>
+    <noscript><p>Use the original dataset link to download the searchable CSV.</p></noscript>
+
+    <section aria-labelledby="search-heading">
+      <h2 id="search-heading">Find listings</h2>
+      <form id="filters">
+        <div>
+          <label for="search">Words in the title</label>
+          <input id="search" type="search" placeholder="e.g. arm connector">
+        </div>
+        <div>
+          <label for="model">Exact leading model label</label>
+          <select id="model">
+            <option value="">All labels</option>
+            <option value="__unparsed">Needs manual interpretation</option>
+          </select>
+        </div>
+        <button type="reset" id="reset-filters">Clear filters</button>
+      </form>
+      <div class="control-bar">
+        <p id="result-count" role="status" aria-live="polite"></p>
+        <button type="button" id="download">Download matching rows</button>
+      </div>
+      <div class="table-wrap" role="region" tabindex="0" aria-label="Matching parts listings">
+        <table>
+          <thead>
+            <tr><th scope="col">Original listing title</th><th scope="col">Model label in title</th></tr>
+          </thead>
+          <tbody id="results"></tbody>
+        </table>
+      </div>
+    </section>
+    <p class="note">Publisher: Reboot Hub, an independent parts and repair supplier. Snapshot data and documentation are available under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+  </main>
+</body>
+</html>

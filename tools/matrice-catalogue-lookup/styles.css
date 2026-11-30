@@ -1,0 +1,68 @@
+:root {
+  color-scheme: light;
+  --ink: #151515;
+  --muted: #464d56;
+  --line: #d9dde3;
+  --accent: #ad1021;
+  --panel: #f5f6f7;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #fff;
+  font: 1rem/1.55 Arial, Helvetica, sans-serif;
+}
+a { color: var(--accent); text-underline-offset: 0.13em; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, .table-wrap:focus-visible {
+  outline: 3px solid #29558c;
+  outline-offset: 2px;
+}
+.skip-link { position: absolute; left: -10000px; top: 0; }
+.skip-link:focus { left: 1rem; padding: .5rem; background: #fff; }
+.brand-bar { padding: 1rem max(1rem, calc((100% - 900px) / 2)); border-bottom: 1px solid var(--line); }
+.brand-bar a { font-weight: 700; }
+main { max-width: 932px; margin: 0 auto; padding: 2.25rem 1rem 3rem; }
+h1 { font-size: clamp(2rem, 5vw, 3.35rem); line-height: 1.12; margin: 0 0 1rem; }
+.intro { max-width: 68ch; color: var(--muted); }
+.sources { display: flex; gap: .55rem 1.2rem; flex-wrap: wrap; }
+section { margin-top: 2rem; }
+h2 { font-size: 1.35rem; margin-bottom: .65rem; }
+form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  align-items: end;
+  gap: .75rem;
+}
+label { display: block; font-weight: 700; margin-bottom: .3rem; }
+input, select, button {
+  min-height: 42px;
+  padding: .45rem .65rem;
+  border: 1px solid #66707a;
+  border-radius: 5px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+input, select { width: 100%; }
+button { cursor: pointer; }
+button:disabled { cursor: default; opacity: .6; }
+.control-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  margin: 1rem 0 .65rem;
+}
+.control-bar p { margin: 0; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 450px; }
+th, td { border: 1px solid var(--line); padding: .7rem .85rem; text-align: left; vertical-align: top; }
+th { background: var(--panel); }
+td:nth-child(2) { width: 24%; }
+.note { color: var(--muted); margin-top: 1.4rem; }
+@media (max-width: 630px) {
+  form { grid-template-columns: minmax(0, 1fr); }
+  form button { justify-self: start; }
+}
