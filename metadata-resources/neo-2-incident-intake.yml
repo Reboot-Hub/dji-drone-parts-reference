@@ -1,0 +1,32 @@
+"@context": https://schema.org/
+type: LearningResource
+creativeWorkStatus: Published
+name: 'DJI Neo 2 After an Incident: Repair Intake Worksheet'
+description: A 20-minute worksheet for classifying evidence in two fictional
+  camera-drone incidents and documenting a safe referral to qualified service.
+id: https://reboot-hub.github.io/dji-drone-parts-reference/lessons/neo-2-incident-intake/
+url: https://reboot-hub.github.io/dji-drone-parts-reference/lessons/neo-2-incident-intake/
+license: https://creativecommons.org/licenses/by/4.0/
+creator:
+- name: Reboot Hub
+  type: Organization
+  id: https://reboot-hub.com/pages/reboot-hub-about-us
+publisher:
+- name: Reboot Hub
+  type: Organization
+  id: https://reboot-hub.com/
+inLanguage:
+- en
+keywords:
+- incident documentation
+- repair intake
+- DJI Neo 2
+- camera drone
+learningResourceType:
+- https://w3id.org/kim/hcrt/worksheet
+educationalLevel:
+- https://w3id.org/kim/educationalLevel/level_A
+datePublished: '2026-11-30'
+timeRequired: PT20M
+isBasedOn:
+- https://reboot-hub.com/blogs/support-learning/dji-neo-2-repair-guide
