@@ -1,0 +1,75 @@
+{
+  "profile": "tabular-data-package",
+  "name": "dji-remote-controller-parts-title-overlap-2026-11-30",
+  "title": "DJI Remote Controller Parts: Listing Title Overlap",
+  "description": "A dated snapshot of 190 public, unique listing titles in the Reboot Hub DJI remote controller parts collection. It groups title wording and flags selected explicit shared-model phrases for manual review.",
+  "sources": [
+    {
+      "title": "Reboot Hub DJI Remote Controller Parts",
+      "path": "https://reboot-hub.com/collections/dji-remote-controller-series-spare-parts"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "resources": [
+    {
+      "name": "listings",
+      "path": "listings.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "listing_url",
+            "type": "string"
+          },
+          {
+            "name": "listing_title",
+            "type": "string"
+          },
+          {
+            "name": "title_family",
+            "type": "string"
+          },
+          {
+            "name": "shared_model_phrase",
+            "type": "string"
+          },
+          {
+            "name": "observed_utc_date",
+            "type": "date"
+          }
+        ],
+        "primaryKey": [
+          "listing_url"
+        ]
+      }
+    },
+    {
+      "name": "title-family-counts",
+      "path": "title-family-counts.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "title_family",
+            "type": "string"
+          },
+          {
+            "name": "listing_count",
+            "type": "integer"
+          }
+        ],
+        "primaryKey": [
+          "title_family"
+        ]
+      }
+    }
+  ]
+}
