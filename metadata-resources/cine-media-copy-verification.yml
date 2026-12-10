@@ -1,0 +1,34 @@
+"@context": https://schema.org/
+type: LearningResource
+creativeWorkStatus: Published
+name: Verificar una copia de video por su huella digital
+description: Práctica de 15 minutos sobre la verificación de una copia de video con
+  SHA-256. Tres archivos de texto ficticios permiten registrar una coincidencia,
+  una diferencia de huellas y una copia ausente. Incluye programa y respuestas.
+id: https://reboot-hub.github.io/dji-drone-parts-reference/lessons/cine-media-copy-verification/
+url: https://reboot-hub.github.io/dji-drone-parts-reference/lessons/cine-media-copy-verification/
+license: https://creativecommons.org/licenses/by/4.0/
+creator:
+- name: Reboot Hub
+  type: Organization
+  id: https://reboot-hub.com/pages/reboot-hub-about-us
+publisher:
+- name: Reboot Hub
+  type: Organization
+  id: https://reboot-hub.com/
+inLanguage:
+- es
+keywords:
+- verificación de archivos
+- preservación digital
+- SHA-256
+- flujo de trabajo audiovisual
+learningResourceType:
+- https://w3id.org/kim/hcrt/worksheet
+educationalLevel:
+- https://w3id.org/kim/educationalLevel/level_A
+datePublished: '2026-11-28'
+timeRequired: PT15M
+isBasedOn:
+- https://reboot-hub.com/es/pages/wiki-dji-mavic-3-cine-ssd-adaptive-board-module
+- https://www.dji.com/support/product/mavic-3

@@ -4,3 +4,4 @@
 - !include metadata-resources/mavic-3-handover-evidence.yml
 - !include metadata-resources/neo-2-incident-intake.yml
 - !include metadata-resources/air-3-accessory-compatibility.yml
+- !include metadata-resources/cine-media-copy-verification.yml
