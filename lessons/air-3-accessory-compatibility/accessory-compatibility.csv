@@ -1,0 +1,5 @@
+accessory_name,target_model,decision,scope_or_limitation,source_urls,checked_on
+DJI Air 3 Low-Noise Propellers,DJI Air 3S,Confirmed,No limitation stated in the cited FAQ entry.,https://www.dji.com/air-3s/faq,2026-12-10
+DJI Air 3 Battery Charging Hub,DJI Air 3S,Confirmed,Check the exact hub model. DJI lists the Air 3 and Air 3S batteries under hub compatibility.,https://www.dji.com/air-3s/faq | https://www.dji.com/air-3s/specs,2026-12-10
+DJI Air 3 Intelligent Flight Battery,DJI Air 3S,Confirmed with a limitation,Off-State QuickTransfer is unavailable on the Air 3S with this battery installed.,https://www.dji.com/air-3s/faq,2026-12-10
+DJI Air 3S Intelligent Flight Battery,DJI Air 3,Confirmed,The store listing confirms compatibility for this pairing. Record feature support only if confirmed separately.,https://app-store.dji.com/product/dji-air-3s-intelligent-flight-battery,2026-12-10

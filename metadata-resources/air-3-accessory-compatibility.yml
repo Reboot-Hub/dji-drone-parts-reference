@@ -1,0 +1,33 @@
+'@context': https://schema.org/
+type: LearningResource
+creativeWorkStatus: Published
+name: DJI Air 3 and Air 3S Accessory Compatibility Worksheet
+description: A 20-minute worksheet for checking the exact accessory before ordering.
+id: https://reboot-hub.github.io/dji-drone-parts-reference/lessons/air-3-accessory-compatibility/
+url: https://reboot-hub.github.io/dji-drone-parts-reference/lessons/air-3-accessory-compatibility/
+license: https://creativecommons.org/licenses/by/4.0/
+creator:
+- name: Reboot Hub
+  type: Organization
+  id: https://reboot-hub.com/pages/reboot-hub-about-us
+publisher:
+- name: Reboot Hub
+  type: Organization
+  id: https://reboot-hub.com/
+inLanguage:
+- en
+keywords:
+- compatibility evidence
+- DJI Air 3
+- DJI Air 3S
+- drone accessories
+learningResourceType:
+- https://w3id.org/kim/hcrt/worksheet
+educationalLevel:
+- https://w3id.org/kim/educationalLevel/level_A
+datePublished: '2026-12-10'
+timeRequired: PT20M
+isBasedOn:
+- https://www.dji.com/air-3s/faq
+- https://www.dji.com/air-3s/specs
+- https://app-store.dji.com/product/dji-air-3s-intelligent-flight-battery
