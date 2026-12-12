@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can I keep my DJI controller? Compare 21 drones | Reboot Hub</title>
+<meta name="description" content="Compare the controllers and goggles on two DJI drone lists. See where firmware, a matching headset or a Neo 2 transceiver can change a purchase decision.">
+<link rel="canonical" href="https://reboot-hub.github.io/dji-drone-parts-reference/tools/controller-reuse/">
+<style>
+:root{--ink:#142336;--body:#344358;--muted:#526175;--rule:#d8dfe6;--wash:#f3f5f7;--red:#b41830;--green:#0a5a47;--serif:Georgia,serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wash);font:1rem/1.55 var(--sans);color:var(--body);border-top:4px solid var(--red)}
+a{color:#124a78;text-decoration-thickness:1px;text-underline-offset:.17em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #176ab2;outline-offset:4px}
+h1,h2,h3,p,dl,figure{margin:0}
+h1,h2,h3,strong,b{color:var(--ink)}
+h1,h2,h3{line-height:1.12;letter-spacing:-.025em}
+h1{font-size:clamp(2rem,4.2vw,3.15rem);font-weight:740;letter-spacing:-.046em}
+h2{font-size:clamp(1.3rem,3vw,1.72rem)}
+h3{font-size:1.11rem}
+.shell{width:min(71rem,100% - 3rem);margin:auto}
+header{background:white;border-bottom:1px solid var(--rule)}
+.top,.row,.foot{display:flex;align-items:center;justify-content:space-between;gap:.85rem;flex-wrap:wrap}
+.top{padding-block:1.1rem}
+.brand{font-size:1.18rem;font-weight:790;letter-spacing:-.045em;color:var(--ink);display:flex;align-items:center;gap:.64rem}
+.brand::before{content:"";display:inline-block;width:.6rem;height:1.18rem;transform:skew(-15deg);background:var(--red)}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem}
+nav a,.foot a{font-weight:630;font-size:.91rem}
+.skip{position:absolute;top:-10rem;left:1rem;background:white;padding:1rem;z-index:10}
+.skip:focus{top:.5rem}
+.intro{padding:2.35rem 0 1.55rem}
+.tag,.edition,.n{font:700 .78rem/1.4 var(--mono);letter-spacing:.07em;text-transform:uppercase}
+.tag{color:var(--red)}
+.edition,.sub{color:var(--muted)}
+.intro h1{margin:.65rem 0 .72rem}
+.intro p{max-width:52rem;font-size:1.05rem}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 19rem;gap:1.25rem;align-items:start}
+.box{background:white;border:1px solid var(--rule);border-radius:.88rem;padding:1.5rem;min-width:0}
+.finder{padding:0;overflow:hidden}
+.controls{padding:1.4rem 1.5rem 1.18rem}
+.pick{display:grid;grid-template-columns:minmax(0,1fr) 3rem minmax(0,1fr);align-items:end;gap:.75rem}
+label{color:var(--ink);display:block;font-size:.89rem;font-weight:665;margin-bottom:.38rem}
+select,button{font:inherit;font-size:1rem;color:var(--ink);min-height:3rem;cursor:pointer}
+select{display:block;border-radius:.5rem;width:100%;padding:.55rem .48rem;border:1px solid #6c7988;background:white;font-weight:610}
+.swap{border-radius:50%;background:#f1f4f7;border:1px solid #647387;display:grid;place-items:center;padding:0}
+.swap:hover{background:#e3e9ee}
+.choose{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;margin-top:1rem;gap:1.2rem}
+.choose p{font-size:.88rem;line-height:1.4;color:var(--muted);padding-bottom:.28rem}
+.answer{background:#14283d;color:#ecf3fa;padding:1.35rem 1.5rem;border-left:5px solid #e02940}
+.answer h2{color:white;font-size:1.47rem;line-height:1.24}
+.answer p{margin-top:.48rem;overflow-wrap:anywhere;font-size:.975rem}
+.answer p:empty,.caution:empty{display:none}
+.caution{margin:1rem 1.5rem 0;padding:1rem;border-left:3px solid #b47116;font-size:.93rem;background:#fff7e9;color:#60400c}
+.caution p+p{margin-top:.52rem}
+.details{padding:1.25rem 1.5rem .9rem}
+.details a{font-size:.88rem}
+.legend{font-size:.9rem;padding:.88rem 1.5rem 1.3rem}
+.scroller{overflow:auto;max-height:30rem;scroll-padding-top:3.5rem;container-type:inline-size}
+.scroller:focus-visible{outline-offset:-3px}
+table{border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed;font-size:.955rem;line-height:1.35}
+td,th{text-align:left;padding:.76rem .85rem;border-bottom:1px solid #e4e8ec;vertical-align:middle;background:white;word-break:normal;overflow-wrap:anywhere}
+th[scope=row]{font-weight:620;color:var(--ink);position:sticky;left:0}
+thead th{position:sticky;top:0;background:#eaf0f5;color:var(--ink);font-size:.88rem;z-index:2}
+th:first-child{width:44%;padding-left:1.5rem}
+td small{display:block;font-size:.79rem;color:var(--muted);margin-top:.15rem}
+td span{font-weight:650}
+.yes{color:var(--green)}
+.no{color:#933047}
+.unknown{color:var(--muted)}
+.verify{color:#85510c}
+tr.group th{background:#f7f8fa;font-size:.77rem;letter-spacing:.065em;text-transform:uppercase;padding:.64rem 1rem .64rem 1.5rem}
+tr.note td{font-size:.88rem;padding:.48rem 1.5rem .75rem;background:#fbfcfe;color:#344357}
+tr.note td p+p{margin-top:.38rem}
+.ref{font-family:var(--mono);font-size:.82rem;font-weight:650;white-space:nowrap}
+.side{display:grid;gap:1.15rem}
+.side h2{font-size:1.18rem}
+.side p,.side li{font-size:.945rem}
+.side p{margin-top:.65rem}
+.side ul{list-style:none;padding:0;margin:.78rem 0 0}
+.side li+li{border-top:1px solid var(--rule)}
+.side a{display:block;padding:.8rem 0;font-weight:640}
+.side li:last-child a{padding-bottom:.12rem}
+.side small{font-size:.82rem;display:block;color:var(--muted);margin-top:.17rem;font-weight:460}
+.dark{color:#344358;background:#eaf0f5;border-color:#d5dfe8}
+.n{color:#8f1024}
+#method{margin-top:1.3rem}
+#method h2,#sources h2{margin:.3rem 0 .85rem}
+.chart{margin:1.05rem 0 .8rem;display:flex;gap:4px;background:white;border-radius:.47rem;overflow:hidden}
+.chart div{height:1.05rem;background:#10644e;flex:83}
+.chart div+div{flex:88;background:#617186}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1.55rem}
+.pair p{font-size:.95rem}
+.count{font-size:1.62rem;line-height:1.25;letter-spacing:-.04em;color:var(--ink);font-weight:720;display:block}
+.noteText{margin-top:1.12rem;line-height:1.53}
+#sources{margin-block:1.3rem}
+.refs{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem 1.45rem;padding:0;margin:.5rem 0}
+.refs li{border-top:1px solid var(--rule);padding-top:.65rem;scroll-margin-top:1rem}
+.refs b{display:inline-block;width:1.62rem;font-family:var(--mono);color:var(--red)}
+.foot{padding:0 0 2rem;color:var(--muted);font-size:.87rem}
+.hide{position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@container (max-width:33rem){td,th{font-size:.88rem;padding:.74rem .35rem}th:first-child{padding-left:.86rem;width:41%}thead th{font-size:.83rem}tr.note td{padding-inline:.86rem}tr.group th{padding-left:.86rem}}
+@media(max-width:58rem){.workspace{grid-template-columns:minmax(0,1fr)}.side{grid-template-columns:repeat(2,minmax(0,1fr))}.side>section:last-child{grid-column:1/-1}}
+@media(max-width:40rem){.shell{width:calc(100% - 1.4rem)}.top{padding:.85rem .2rem}.intro{padding:1.4rem .25rem 1.1rem}.intro p{font-size:1rem}nav{gap:.85rem}nav a{font-size:.83rem}.tag,.edition{font-size:.72rem}.intro .row{gap:.25rem}.controls,.details,.answer,.box:not(.finder){padding:1rem}.pick{grid-template-columns:1fr;gap:.5rem;position:relative}.pick label{margin-bottom:.28rem}.pick>div{width:calc(100% - 3.25rem)}.swap{position:absolute;right:0;top:50%;transform:translateY(-20%);width:2.75rem;min-height:2.75rem}.choose,.side,.refs{grid-template-columns:1fr;gap:.78rem}.choose{margin-top:.7rem}.choose p{font-size:.86rem;padding-bottom:0}.caution{margin:.85rem 1rem 0}.legend{padding:1rem}.pair{gap:1rem}.refs li{font-size:.9rem}.answer h2{font-size:1.32rem}.details{gap:.36rem}.foot{gap:.53rem}}
+@media print{header,nav,.side,.swap,.skip,.details a,.choose p,.foot{display:none}body{background:white;color:black}.shell{width:100%}.box{border:0;padding:0}.workspace{display:block}.scroller{overflow:visible;max-height:none}.answer{background:white;color:black;border-left:3px solid #777}.answer h2{color:black}.pick{display:flex}.pick>div{width:50%}th,td{position:static!important;font-size:10pt}tr{break-inside:avoid}#method,#sources{break-inside:avoid}.finder{overflow:visible}}
+</style>
+</head>
+<body>
+<a class="skip" href="#compare">Skip to comparison</a>
+<header><div class="shell top"><div class="brand">Reboot Hub</div><nav aria-label="Page sections"><a href="#method">Method</a><a href="#sources">Sources</a><a href="https://reboot-hub.com/pages/wiki-accessories-compatibility">Accessory guide</a></nav></div></header>
+<main class="shell" id="compare">
+<div class="intro">
+<div class="row"><span class="tag">DJI equipment guide</span><span class="edition">21 drones · 18 devices &nbsp; / &nbsp; Checked 13 Dec 2026</span></div>
+<h1>Can I keep my DJI controller?</h1>
+<p>Compare two drones before buying a replacement. Check the model printed on your controller or goggles, including any letter after the number.</p>
+</div>
+<div class="workspace">
+<section class="box finder" aria-label="Compare equipment">
+<div class="controls" id="choices" hidden>
+<div class="pick">
+<div><label for="from">Current drone</label><select id="from" name="from"><option value="Mini 2">Mini 2</option><option value="Mini 2 SE">Mini 2 SE</option><option value="Mini 3">Mini 3</option><option value="Mini 3 Pro">Mini 3 Pro</option><option value="Mini 4K">Mini 4K</option><option value="Mini 4 Pro" selected>Mini 4 Pro</option><option value="Mini 5 Pro">Mini 5 Pro</option><option value="Air 2S">Air 2S</option><option value="Air 3">Air 3</option><option value="Air 3S">Air 3S</option><option value="Mavic 3">Mavic 3</option><option value="Mavic 3 Pro">Mavic 3 Pro</option><option value="Mavic 4 Pro">Mavic 4 Pro</option><option value="Flip">Flip</option><option value="Neo">Neo</option><option value="Neo 2">Neo 2</option><option value="Lito 1">Lito 1</option><option value="Lito X1">Lito X1</option><option value="Avata">Avata</option><option value="Avata 2">Avata 2</option><option value="Avata 360">Avata 360</option></select></div>
+<button class="swap" type="button" id="swap" aria-label="Swap current and next drone" title="Swap drones"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h17l-4-4m5 12H4l4 4"/></svg></button>
+<div><label for="to">Next drone</label><select id="to" name="to"><option value="Mini 2">Mini 2</option><option value="Mini 2 SE">Mini 2 SE</option><option value="Mini 3">Mini 3</option><option value="Mini 3 Pro">Mini 3 Pro</option><option value="Mini 4K">Mini 4K</option><option value="Mini 4 Pro">Mini 4 Pro</option><option value="Mini 5 Pro" selected>Mini 5 Pro</option><option value="Air 2S">Air 2S</option><option value="Air 3">Air 3</option><option value="Air 3S">Air 3S</option><option value="Mavic 3">Mavic 3</option><option value="Mavic 3 Pro">Mavic 3 Pro</option><option value="Mavic 4 Pro">Mavic 4 Pro</option><option value="Flip">Flip</option><option value="Neo">Neo</option><option value="Neo 2">Neo 2</option><option value="Lito 1">Lito 1</option><option value="Lito X1">Lito X1</option><option value="Avata">Avata</option><option value="Avata 2">Avata 2</option><option value="Avata 360">Avata 360</option></select></div>
+</div>
+<div class="choose"><div><label for="gear">Your equipment</label><select id="gear" name="gear"><option value="all">All 18 devices</option><optgroup label="Standard controllers"><option value="RC-N1">RC-N1</option><option value="RC-N1C">RC-N1C</option><option value="RC-N2">RC-N2</option><option value="RC-N3">RC-N3</option><option value="RC">RC</option><option value="RC 2">RC 2</option><option value="RC Pro">RC Pro</option><option value="RC Pro 2">RC Pro 2</option><option value="Smart Controller">Smart Controller</option></optgroup><optgroup label="FPV and motion controllers"><option value="FPV Remote Controller 2">FPV Remote Controller 2</option><option value="FPV Remote Controller 3">FPV Remote Controller 3</option><option value="RC Motion 2">RC Motion 2</option><option value="RC Motion 3">RC Motion 3</option></optgroup><optgroup label="Goggles"><option value="Goggles 2">Goggles 2</option><option value="Goggles 3">Goggles 3</option><option value="Goggles N3">Goggles N3</option><option value="Goggles Integra">Goggles Integra</option><option value="FPV Goggles V2">FPV Goggles V2</option></optgroup></select></div><p>Choose a specific item to check it alone. Each result covers one device at a time.</p></div>
+</div>
+<noscript><p class="controls">This comparison starts with Mini 4 Pro and Mini 5 Pro. Download the CSV files or the field sheet for all 21 drones.</p></noscript>
+<div class="answer" role="status" aria-atomic="true"><h2 id="result">Four shared standard controllers</h2><p id="names">RC-N2, RC-N3, RC 2 and RC Pro 2 appear on both lists.</p><p id="focus">Mini 5 Pro has no compatible goggles among the five checked.</p></div>
+<div class="caution" id="warnings"></div>
+<div class="row details"><h2 id="resulthead">Equipment check</h2><a id="perma" href="#from=mini-4-pro&amp;to=mini-5-pro">Link to this comparison</a></div>
+<div class="scroller" tabindex="0" role="region" aria-labelledby="resulthead">
+<table><caption class="hide" id="caption">Mini 4 Pro and Mini 5 Pro by device</caption><thead><tr><th scope="col">Device</th><th scope="col" id="left">Mini 4 Pro</th><th scope="col" id="right">Mini 5 Pro</th></tr></thead>
+<tbody id="results"><tr class="group"><th colspan="3">Standard controllers</th></tr><tr><th scope="row">RC-N1</th><td><span class="no">No</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a></small></td><td><span class="no">No</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a></small></td></tr><tr><th scope="row">RC-N1C</th><td><span class="no">No</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a></small></td><td><span class="no">No</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a></small></td></tr><tr><th scope="row">RC-N2</th><td><span class="yes">Listed</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a></small></td><td><span class="yes">Listed</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a> <a class="ref" href="#ref-M" aria-label="M · DJI Mini 5 Pro release notes">M</a></small></td></tr><tr><th scope="row">RC-N3</th><td><span class="yes">Listed</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a></small></td><td><span class="yes">Listed</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a> <a class="ref" href="#ref-M" aria-label="M · DJI Mini 5 Pro release notes">M</a></small></td></tr><tr><th scope="row">RC</th><td><span class="no">No</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a></small></td><td><span class="no">No</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a></small></td></tr><tr><th scope="row">RC 2</th><td><span class="yes">Listed</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a></small></td><td><span class="yes">Listed</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a> <a class="ref" href="#ref-M" aria-label="M · DJI Mini 5 Pro release notes">M</a></small></td></tr><tr><th scope="row">RC Pro</th><td><span class="no">No</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a></small></td><td><span class="no">No</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a></small></td></tr><tr><th scope="row">RC Pro 2</th><td><span class="yes">Listed</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a></small></td><td><span class="yes">Listed</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a> <a class="ref" href="#ref-M" aria-label="M · DJI Mini 5 Pro release notes">M</a></small></td></tr><tr><th scope="row">Smart Controller</th><td><span class="no">No</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a></small></td><td><span class="no">No</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a></small></td></tr><tr class="group"><th colspan="3">FPV and motion controllers</th></tr><tr><th scope="row">FPV Remote Controller 2</th><td><span class="no">No</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a> <a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td><td><span class="no">No</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a> <a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td></tr><tr><th scope="row">FPV Remote Controller 3</th><td><span class="no">No</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a> <a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td><td><span class="no">No</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a> <a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td></tr><tr><th scope="row">RC Motion 2</th><td><span class="yes">Listed</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a> <a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td><td><span class="no">No</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a> <a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td></tr><tr><th scope="row">RC Motion 3</th><td><span class="yes">Listed</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a> <a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td><td><span class="no">No</span><small><a class="ref" href="#ref-R" aria-label="R · DJI controller chart">R</a> <a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td></tr><tr class="group"><th colspan="3">Goggles</th></tr><tr><th scope="row">Goggles 2</th><td><span class="yes">Listed</span><small><a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td><td><span class="no">No</span><small><a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td></tr><tr><th scope="row">Goggles 3</th><td><span class="yes">Listed</span><small><a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td><td><span class="no">No</span><small><a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td></tr><tr><th scope="row">Goggles N3</th><td><span class="no">No</span><small><a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td><td><span class="no">No</span><small><a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td></tr><tr><th scope="row">Goggles Integra</th><td><span class="yes">Listed</span><small><a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td><td><span class="no">No</span><small><a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td></tr><tr><th scope="row">FPV Goggles V2</th><td><span class="no">No</span><small><a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td><td><span class="no">No</span><small><a class="ref" href="#ref-G" aria-label="G · DJI goggles and functions">G</a></small></td></tr></tbody></table></div>
+<p class="legend"><b>Listed</b> means DJI shows this pair as compatible. <b>No</b> means DJI explicitly marks it incompatible. <b>Unlisted</b> means an exact entry is missing. <b>Verify</b> signals conflicting guidance. Check the combination and firmware before relying on a full kit.</p>
+</section>
+<aside class="side" aria-label="Reference material">
+<section class="box"><h2>Common upgrades</h2>
+<ul>
+<li><a class="preset" href="#from=mini-2&amp;to=mini-4k&amp;gear=rc-n1c">Mini 2 to Mini 4K<small>What does the C in RC-N1C change?</small></a></li>
+<li><a class="preset" href="#from=mini-4-pro&amp;to=mini-5-pro&amp;gear=goggles-3">Mini 4 Pro to Mini 5 Pro<small>Can I carry over Goggles 3?</small></a></li>
+<li><a class="preset" href="#from=air-3&amp;to=air-3s">Air 3 to Air 3S<small>Check the controllers and goggles separately.</small></a></li>
+<li><a class="preset" href="#from=neo&amp;to=neo-2">Neo to Neo 2<small>Check the extra hardware.</small></a></li>
+</ul></section>
+<section class="box"><h2>Use it offline</h2><ul>
+<li><a href="field-sheet.pdf" download>Printable field sheet<small>Three pages with references</small></a></li>
+<li><a href="device-checks.csv" download>Device checks · CSV<small>378 pairs with sources and limitations</small></a></li>
+<li><a href="controller-overlap.csv" download>Shared controllers · CSV<small>171 comparisons for 19 models</small></a></li>
+</ul></section>
+<section class="box dark"><h2>Before you buy</h2><p>Read the full name on the label. DJI RC and DJI RC 2 are distinct remotes. Goggles 2 and FPV Goggles V2 are different headsets.</p><a href="https://reboot-hub.com/pages/wiki-accessories-compatibility">See the Reboot Hub accessory guide</a></section>
+</aside>
+</div>
+<section class="box" id="method">
+<span class="n">How we counted</span><h2>Which drone pairs share a standard controller?</h2>
+<p>Reboot Hub compared nine standard controller models. Of the 21 drones, 19 had at least one confirmed choice in that group. Pairing those 19 once each gave 171 distinct comparisons. Avata and Avata 2 remain in the lookup for FPV and motion equipment.</p>
+<div class="chart" aria-hidden="true"><div></div><div></div></div>
+<div class="pair"><div><span class="count">83 of 171</span><p>share at least one listed standard controller.</p></div><div><span class="count">88 of 171</span><p>have no confirmed standard controller in common.</p></div></div>
+<p class="noteText">For each pair we intersected the two lists of standard controllers. We treat RC-N1 and RC-N1C as separate devices. The overlap count excludes FPV remotes, motion controllers, headsets and the unresolved RC Pro 2 entry for Avata 360. Neo 2 still needs a Digital Transceiver. Counts describe this sample and give no estimate of how often buyers can reuse their own gear.</p>
+</section>
+<section class="box" id="sources">
+<span class="n">Evidence</span><h2>Read the DJI sources</h2>
+<ul class="refs"><li id="ref-R"><b>R</b><a href="https://support.dji.com/help/content?customId=en-us03400006882&amp;lang=en&amp;re=US&amp;spaceId=34">DJI controller chart</a></li><li id="ref-G"><b>G</b><a href="https://support.dji.com/help/content?customId=01700010143&amp;lang=en&amp;paperDocType=ARTICLE&amp;re=NZ&amp;spaceId=17">DJI goggles and functions</a></li><li id="ref-N"><b>N</b><a href="https://support.dji.com/help/content?customId=01700007462&amp;spaceId=17">DJI Mini 4K and Mini 2 SE guide</a></li><li id="ref-M"><b>M</b><a href="https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/mini_5_pro/RN/20261113/DJI_Mini_5_Pro_Release_Notes_EN.pdf">DJI Mini 5 Pro release notes</a></li><li id="ref-A"><b>A</b><a href="https://terra-1-g.djicdn.com/6189933d30024fc1b331bffe4fe41837/air-3s/RN/20261113/DJI_Air_3S_Release_Notes_en.pdf">DJI Air 3S release notes</a></li><li id="ref-P"><b>P</b><a href="https://www.dji.com/uk/rc-pro-2/specs?set_region=GB">DJI RC Pro 2 specifications</a></li><li id="ref-D"><b>D</b><a href="https://www.dji.com/uk/neo-2/faq?set_region=GB">DJI Neo 2 FAQ</a></li><li id="ref-V"><b>V</b><a href="https://repair.dji.com/help/content?customId=01700043652&amp;lang=en&amp;paperDocType=ARTICLE&amp;re=DK&amp;spaceId=17">DJI Avata 360 setup guide</a></li><li id="ref-C"><b>C</b><a href="https://repair.dji.com/help/content?customId=01700043652&amp;documentType=&amp;lang=zh-CN&amp;paperDocType=ARTICLE&amp;re=CN&amp;spaceId=17">DJI Avata 360 guide in Chinese</a></li><li id="ref-F"><b>F</b><a href="https://www.dji.com/air-3s/faq">DJI Air 3S FAQ</a></li></ul>
+<p class="noteText">For goggles, we use an exact model in the compatibility table or an explicit pairing in the function table. A series label alone cannot settle an individual model. Firmware numbers refer to their specific combination. They can change with software releases.</p>
+<p class="noteText">This is an independent comparison by Reboot Hub, a drone equipment supplier. It is based on published documents. We did not bench-test these combinations. DJI has not endorsed this resource.</p>
+</section>
+</main>
+<footer class="shell foot"><span>Reboot Hub · 13 December 2026</span><a href="#compare">Back to comparison</a></footer>
+<script type="application/json" id="facts">{"models":["Mini 2","Mini 2 SE","Mini 3","Mini 3 Pro","Mini 4K","Mini 4 Pro","Mini 5 Pro","Air 2S","Air 3","Air 3S","Mavic 3","Mavic 3 Pro","Mavic 4 Pro","Flip","Neo","Neo 2","Lito 1","Lito X1","Avata","Avata 2","Avata 360"],"groups":[["Standard controllers",["RC-N1","RC-N1C","RC-N2","RC-N3","RC","RC 2","RC Pro","RC Pro 2","Smart Controller"]],["FPV and motion controllers",["FPV Remote Controller 2","FPV Remote Controller 3","RC Motion 2","RC Motion 3"]],["Goggles",["Goggles 2","Goggles 3","Goggles N3","Goggles Integra","FPV Goggles V2"]]],"data":{"Mini 2":{"RC-N1":["yes","","RN"],"RC-N1C":["no","Check the C suffix. Among these 21 models, only Mini 4K has a positive RC-N1C entry.","RN"],"RC-N2":["no","","R"],"RC-N3":["no","","R"],"RC":["no","","R"],"RC 2":["no","","R"],"RC Pro":["no","","R"],"RC Pro 2":["no","","R"],"Smart Controller":["yes","","R"],"FPV Remote Controller 2":["no","","R"],"FPV Remote Controller 3":["no","","R"],"RC Motion 2":["no","","R"],"RC Motion 3":["no","","R"],"Goggles 2":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles 3":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles N3":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles Integra":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"FPV Goggles V2":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"]},"Mini 2 SE":{"RC-N1":["yes","","RN"],"RC-N1C":["no","Check the C suffix. Among these 21 models, only Mini 4K has a positive RC-N1C entry.","RN"],"RC-N2":["no","","R"],"RC-N3":["no","","R"],"RC":["no","","R"],"RC 2":["no","","R"],"RC Pro":["no","","R"],"RC Pro 2":["no","","R"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","R"],"FPV Remote Controller 3":["no","","R"],"RC Motion 2":["no","","R"],"RC Motion 3":["no","","R"],"Goggles 2":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles 3":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles N3":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles Integra":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"FPV Goggles V2":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"]},"Mini 3":{"RC-N1":["yes","","R"],"RC-N1C":["no","","R"],"RC-N2":["no","","R"],"RC-N3":["no","","R"],"RC":["yes","","R"],"RC 2":["no","","R"],"RC Pro":["no","","R"],"RC Pro 2":["no","","R"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","R"],"FPV Remote Controller 3":["no","","R"],"RC Motion 2":["no","","R"],"RC Motion 3":["no","","R"],"Goggles 2":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles 3":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles N3":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles Integra":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"FPV Goggles V2":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"]},"Mini 3 Pro":{"RC-N1":["yes","","R"],"RC-N1C":["no","","R"],"RC-N2":["no","","R"],"RC-N3":["no","","R"],"RC":["yes","","R"],"RC 2":["no","","R"],"RC Pro":["yes","","R"],"RC Pro 2":["no","","R"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","RG"],"FPV Remote Controller 3":["no","","RG"],"RC Motion 2":["yes","DJI function table lists Goggles 2 or Goggles Integra with RC Motion 2 at v01.00.06.00 or later. Check feature limits.","RG"],"RC Motion 3":["no","","RG"],"Goggles 2":["yes","DJI function table lists Goggles 2 or Goggles Integra with RC Motion 2 at v01.00.06.00 or later. Check feature limits.","G"],"Goggles 3":["no","","G"],"Goggles N3":["no","","G"],"Goggles Integra":["yes","DJI function table lists Goggles 2 or Goggles Integra with RC Motion 2 at v01.00.06.00 or later. Check feature limits.","G"],"FPV Goggles V2":["no","","G"]},"Mini 4K":{"RC-N1":["yes","","RN"],"RC-N1C":["yes","Check the C suffix. Among these 21 models, only Mini 4K has a positive RC-N1C entry.","RN"],"RC-N2":["no","","R"],"RC-N3":["no","","R"],"RC":["no","","R"],"RC 2":["no","","R"],"RC Pro":["no","","R"],"RC Pro 2":["no","","R"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","R"],"FPV Remote Controller 3":["no","","R"],"RC Motion 2":["no","","R"],"RC Motion 3":["no","","R"],"Goggles 2":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles 3":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles N3":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles Integra":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"FPV Goggles V2":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"]},"Mini 4 Pro":{"RC-N1":["no","","R"],"RC-N1C":["no","","R"],"RC-N2":["yes","","R"],"RC-N3":["yes","","R"],"RC":["no","","R"],"RC 2":["yes","","R"],"RC Pro":["no","","R"],"RC Pro 2":["yes","","R"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","RG"],"FPV Remote Controller 3":["no","","RG"],"RC Motion 2":["yes","DJI function table lists Goggles 2 or Goggles Integra with RC Motion 2 at v01.00.0300 or later. Check feature limits.","RG"],"RC Motion 3":["yes","DJI function table lists Goggles 3 with RC Motion 3 at v01.00.0400 or later. Check feature limits.","RG"],"Goggles 2":["yes","DJI function table lists Goggles 2 or Goggles Integra with RC Motion 2 at v01.00.0300 or later. Check feature limits.","G"],"Goggles 3":["yes","DJI function table lists Goggles 3 with RC Motion 3 at v01.00.0400 or later. Check feature limits.","G"],"Goggles N3":["no","","G"],"Goggles Integra":["yes","DJI function table lists Goggles 2 or Goggles Integra with RC Motion 2 at v01.00.0300 or later. Check feature limits.","G"],"FPV Goggles V2":["no","","G"]},"Mini 5 Pro":{"RC-N1":["no","","R"],"RC-N1C":["no","","R"],"RC-N2":["yes","The 13 Nov 2026 release notes list this remote. Check your installed firmware.","RM"],"RC-N3":["yes","The 13 Nov 2026 release notes list this remote. Check your installed firmware.","RM"],"RC":["no","","R"],"RC 2":["yes","The 13 Nov 2026 release notes list this remote. Check your installed firmware.","RM"],"RC Pro":["no","","R"],"RC Pro 2":["yes","The 13 Nov 2026 release notes list this remote. Check your installed firmware.","RM"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","RG"],"FPV Remote Controller 3":["no","","RG"],"RC Motion 2":["no","","RG"],"RC Motion 3":["no","","RG"],"Goggles 2":["no","","G"],"Goggles 3":["no","","G"],"Goggles N3":["no","","G"],"Goggles Integra":["no","","G"],"FPV Goggles V2":["no","","G"]},"Air 2S":{"RC-N1":["yes","","R"],"RC-N1C":["no","","R"],"RC-N2":["no","","R"],"RC-N3":["no","","R"],"RC":["yes","","R"],"RC 2":["no","","R"],"RC Pro":["yes","","R"],"RC Pro 2":["no","","R"],"Smart Controller":["yes","","R"],"FPV Remote Controller 2":["no","","R"],"FPV Remote Controller 3":["no","","R"],"RC Motion 2":["no","","R"],"RC Motion 3":["no","","R"],"Goggles 2":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles 3":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles N3":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles Integra":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"FPV Goggles V2":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"]},"Air 3":{"RC-N1":["no","","R"],"RC-N1C":["no","","R"],"RC-N2":["yes","","R"],"RC-N3":["yes","","R"],"RC":["no","","R"],"RC 2":["yes","","R"],"RC Pro":["no","","R"],"RC Pro 2":["yes","","R"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","RG"],"FPV Remote Controller 3":["no","","RG"],"RC Motion 2":["yes","DJI function table lists Goggles 2 or Goggles Integra with RC Motion 2 at v01.00.06.00 or later. Check feature limits.","RG"],"RC Motion 3":["yes","DJI function table lists Goggles 3 with RC Motion 3 at v01.00.12.00 or later. Check feature limits.","RG"],"Goggles 2":["yes","DJI function table lists Goggles 2 or Goggles Integra with RC Motion 2 at v01.00.06.00 or later. Check feature limits.","G"],"Goggles 3":["yes","DJI function table lists Goggles 3 with RC Motion 3 at v01.00.12.00 or later. Check feature limits.","G"],"Goggles N3":["no","","G"],"Goggles Integra":["yes","DJI function table lists Goggles 2 or Goggles Integra with RC Motion 2 at v01.00.06.00 or later. Check feature limits.","G"],"FPV Goggles V2":["no","","G"]},"Air 3S":{"RC-N1":["no","","R"],"RC-N1C":["no","","R"],"RC-N2":["yes","The 13 Nov 2026 release notes list this remote. Check your installed firmware.","RA"],"RC-N3":["yes","The 13 Nov 2026 release notes list this remote. Check your installed firmware.","RA"],"RC":["no","","R"],"RC 2":["yes","The 13 Nov 2026 release notes list this remote. Check your installed firmware.","RA"],"RC Pro":["no","","R"],"RC Pro 2":["yes","The 13 Nov 2026 release notes list this remote. Check your installed firmware. The Air 3S FAQ omits RC Pro 2. The release notes and controller specifications both list it.","RAPF"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","RG"],"FPV Remote Controller 3":["no","","RG"],"RC Motion 2":["no","","RG"],"RC Motion 3":["no","","RG"],"Goggles 2":["no","","G"],"Goggles 3":["no","","G"],"Goggles N3":["no","","G"],"Goggles Integra":["no","","G"],"FPV Goggles V2":["no","","G"]},"Mavic 3":{"RC-N1":["yes","","R"],"RC-N1C":["no","","R"],"RC-N2":["no","","R"],"RC-N3":["no","","R"],"RC":["yes","","R"],"RC 2":["no","","R"],"RC Pro":["yes","","R"],"RC Pro 2":["no","","R"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","R"],"FPV Remote Controller 3":["no","","R"],"RC Motion 2":["yes","DJI function table lists Goggles 2 or Goggles Integra with RC Motion 2 at v01.00.1100 or later. Check feature limits.","RG"],"RC Motion 3":["no","","R"],"Goggles 2":["yes","DJI function table lists Goggles 2 or Goggles Integra with RC Motion 2 at v01.00.1100 or later. Check feature limits.","G"],"Goggles 3":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles N3":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles Integra":["yes","DJI function table lists Goggles 2 or Goggles Integra with RC Motion 2 at v01.00.1100 or later. Check feature limits.","G"],"FPV Goggles V2":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"]},"Mavic 3 Pro":{"RC-N1":["yes","","R"],"RC-N1C":["no","","R"],"RC-N2":["no","","R"],"RC-N3":["no","","R"],"RC":["yes","","R"],"RC 2":["no","","R"],"RC Pro":["yes","","R"],"RC Pro 2":["no","","R"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","R"],"FPV Remote Controller 3":["no","","R"],"RC Motion 2":["yes","DJI function table lists Goggles 2 or Goggles Integra with RC Motion 2 at v01.01.0100 or later. Check feature limits.","RG"],"RC Motion 3":["no","","R"],"Goggles 2":["yes","DJI function table lists Goggles 2 or Goggles Integra with RC Motion 2 at v01.01.0100 or later. Check feature limits.","G"],"Goggles 3":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles N3":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"],"Goggles Integra":["yes","DJI function table lists Goggles 2 or Goggles Integra with RC Motion 2 at v01.01.0100 or later. Check feature limits.","G"],"FPV Goggles V2":["unknown","No exact model row in the selected goggles table. Check the model guide.","G"]},"Mavic 4 Pro":{"RC-N1":["no","","R"],"RC-N1C":["no","","R"],"RC-N2":["no","","R"],"RC-N3":["no","","R"],"RC":["no","","R"],"RC 2":["yes","","R"],"RC Pro":["no","","R"],"RC Pro 2":["yes","","R"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","RG"],"FPV Remote Controller 3":["no","","RG"],"RC Motion 2":["no","","RG"],"RC Motion 3":["no","","RG"],"Goggles 2":["no","","G"],"Goggles 3":["no","","G"],"Goggles N3":["no","","G"],"Goggles Integra":["no","","G"],"FPV Goggles V2":["no","","G"]},"Flip":{"RC-N1":["no","","R"],"RC-N1C":["no","","R"],"RC-N2":["yes","","R"],"RC-N3":["yes","","R"],"RC":["no","","R"],"RC 2":["yes","","R"],"RC Pro":["no","","R"],"RC Pro 2":["no","","R"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","RG"],"FPV Remote Controller 3":["no","","RG"],"RC Motion 2":["no","","RG"],"RC Motion 3":["no","","RG"],"Goggles 2":["no","","G"],"Goggles 3":["no","","G"],"Goggles N3":["no","","G"],"Goggles Integra":["no","","G"],"FPV Goggles V2":["no","","G"]},"Neo":{"RC-N1":["no","","R"],"RC-N1C":["no","","R"],"RC-N2":["yes","","R"],"RC-N3":["yes","","R"],"RC":["no","","R"],"RC 2":["yes","","R"],"RC Pro":["no","","R"],"RC Pro 2":["no","","R"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","RG"],"FPV Remote Controller 3":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","RG"],"RC Motion 2":["no","","RG"],"RC Motion 3":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","RG"],"Goggles 2":["no","","G"],"Goggles 3":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","G"],"Goggles N3":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","G"],"Goggles Integra":["no","","G"],"FPV Goggles V2":["no","","G"]},"Neo 2":{"RC-N1":["no","","R"],"RC-N1C":["no","","R"],"RC-N2":["yes","DJI specifies the Neo 2 Digital Transceiver for use with a remote or goggles.","RD"],"RC-N3":["yes","DJI specifies the Neo 2 Digital Transceiver for use with a remote or goggles.","RD"],"RC":["no","","R"],"RC 2":["yes","DJI specifies the Neo 2 Digital Transceiver for use with a remote or goggles.","RD"],"RC Pro":["no","","R"],"RC Pro 2":["no","","R"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","RG"],"FPV Remote Controller 3":["yes","DJI specifies the Neo 2 Digital Transceiver for use with a remote or goggles. Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","RGD"],"RC Motion 2":["no","","RG"],"RC Motion 3":["yes","DJI specifies the Neo 2 Digital Transceiver for use with a remote or goggles. Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","RGD"],"Goggles 2":["no","","G"],"Goggles 3":["yes","DJI specifies the Neo 2 Digital Transceiver for use with a remote or goggles. Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","GD"],"Goggles N3":["yes","DJI specifies the Neo 2 Digital Transceiver for use with a remote or goggles. Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","GD"],"Goggles Integra":["no","","G"],"FPV Goggles V2":["no","","G"]},"Lito 1":{"RC-N1":["no","","R"],"RC-N1C":["no","","R"],"RC-N2":["yes","","R"],"RC-N3":["yes","","R"],"RC":["no","","R"],"RC 2":["yes","","R"],"RC Pro":["no","","R"],"RC Pro 2":["no","","R"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","RG"],"FPV Remote Controller 3":["no","","RG"],"RC Motion 2":["no","","RG"],"RC Motion 3":["no","","RG"],"Goggles 2":["no","","G"],"Goggles 3":["no","","G"],"Goggles N3":["no","","G"],"Goggles Integra":["no","","G"],"FPV Goggles V2":["no","","G"]},"Lito X1":{"RC-N1":["no","","R"],"RC-N1C":["no","","R"],"RC-N2":["yes","","R"],"RC-N3":["yes","","R"],"RC":["no","","R"],"RC 2":["yes","","R"],"RC Pro":["no","","R"],"RC Pro 2":["no","","R"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","RG"],"FPV Remote Controller 3":["no","","RG"],"RC Motion 2":["no","","RG"],"RC Motion 3":["no","","RG"],"Goggles 2":["no","","G"],"Goggles 3":["no","","G"],"Goggles N3":["no","","G"],"Goggles Integra":["no","","G"],"FPV Goggles V2":["no","","G"]},"Avata":{"RC-N1":["no","","R"],"RC-N1C":["no","","R"],"RC-N2":["no","","R"],"RC-N3":["no","","R"],"RC":["no","","R"],"RC 2":["no","","R"],"RC Pro":["no","","R"],"RC Pro 2":["no","","R"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","RG"],"FPV Remote Controller 3":["no","","RG"],"RC Motion 2":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","RG"],"RC Motion 3":["no","","RG"],"Goggles 2":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","G"],"Goggles 3":["no","","G"],"Goggles N3":["no","","G"],"Goggles Integra":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","G"],"FPV Goggles V2":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","G"]},"Avata 2":{"RC-N1":["no","","R"],"RC-N1C":["no","","R"],"RC-N2":["no","","R"],"RC-N3":["no","","R"],"RC":["no","","R"],"RC 2":["no","","R"],"RC Pro":["no","","R"],"RC Pro 2":["no","","R"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","RG"],"FPV Remote Controller 3":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","RG"],"RC Motion 2":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","RG"],"RC Motion 3":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","RG"],"Goggles 2":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","G"],"Goggles 3":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","G"],"Goggles N3":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","G"],"Goggles Integra":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit.","G"],"FPV Goggles V2":["no","","G"]},"Avata 360":{"RC-N1":["no","","R"],"RC-N1C":["no","","R"],"RC-N2":["yes","DJI rules out using this remote with goggles on Avata 360.","RV"],"RC-N3":["yes","DJI rules out using this remote with goggles on Avata 360.","RV"],"RC":["no","","R"],"RC 2":["yes","DJI rules out using this remote with goggles on Avata 360.","RV"],"RC Pro":["no","","R"],"RC Pro 2":["verify","The chart flags V01.00.0700 or later. The English guide omits this model and the Chinese guide describes support as pending. Verify the installed versions and latest release notes before purchase.","RVCP"],"Smart Controller":["no","","R"],"FPV Remote Controller 2":["no","","RG"],"FPV Remote Controller 3":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit. DJI specifies Goggles 3 or Goggles N3 with RC Motion 3 or FPV Remote Controller 3.","RGV"],"RC Motion 2":["no","","RG"],"RC Motion 3":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit. DJI specifies Goggles 3 or Goggles N3 with RC Motion 3 or FPV Remote Controller 3.","RGV"],"Goggles 2":["no","","G"],"Goggles 3":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit. DJI specifies Goggles 3 or Goggles N3 with RC Motion 3 or FPV Remote Controller 3.","GV"],"Goggles N3":["yes","Check the exact headset and control combination. Separate positive entries do not confirm a complete kit. DJI specifies Goggles 3 or Goggles N3 with RC Motion 3 or FPV Remote Controller 3.","GV"],"Goggles Integra":["no","","G"],"FPV Goggles V2":["no","","G"]}},"refs":{"R":"DJI controller chart","G":"DJI goggles and functions","N":"DJI Mini 4K and Mini 2 SE guide","M":"DJI Mini 5 Pro release notes","A":"DJI Air 3S release notes","P":"DJI RC Pro 2 specifications","D":"DJI Neo 2 FAQ","V":"DJI Avata 360 setup guide","C":"DJI Avata 360 guide in Chinese","F":"DJI Air 3S FAQ"}}</script>
+<script>
+'use strict';
+(() => {
+  const el = id => document.getElementById(id);
+  const {models, groups, data, refs} = JSON.parse(el('facts').textContent);
+  const allGear = groups.flatMap(group => group[1]);
+  const slug = name => name.toLowerCase().replaceAll(' ', '-');
+  const labels = {yes:'Listed', no:'No', unknown:'Unlisted', verify:'Verify'};
+  const summary = (a,b,g) => {
+    const left = data[a][g][0], right = data[b][g][0];
+    if (right === 'verify') return 'Confirm the firmware first';
+    if (right === 'unknown') return 'No exact listing for ' + b;
+    if (right === 'no') return b + ' cannot use ' + g;
+    if (a === b || left !== 'yes') return 'DJI lists ' + g + ' for ' + b;
+    return 'DJI lists ' + g + ' for both drones';
+  };
+  function make(name,text,cls) {
+    const obj = document.createElement(name);
+    if (text) obj.textContent = text;
+    if (cls) obj.className = cls;
+    return obj;
+  }
+  const note = (m,g) => data[m][g][1];
+  function rowFor(g,a,b) {
+    const row = make('tr');
+    const name = make('th',g); name.scope = 'row';
+    row.append(name);
+    for (const m of [a,b]) {
+      const [status,,ids] = data[m][g];
+      const cell=make('td');
+      cell.append(make('span',labels[status],status));
+      const evidence=make('small');
+      for (const ref of ids) {
+        const link=make('a', ref, 'ref');
+        link.href='#ref-'+ref;
+        link.setAttribute('aria-label',ref+' · '+refs[ref]);
+        evidence.append(link,' ');
+      }
+      cell.append(evidence);
+      row.append(cell);
+    }
+    return row;
+  }
+  function draw() {
+    const [a,b,g]=['from','to','gear'].map(id => el(id).value);
+    const common = groups[0][1].filter(dev => data[a][dev][0] === 'yes' && data[b][dev][0] === 'yes');
+    const noun = common.length===1?'controller':'controllers';
+    const headsets = groups[2][1].filter(dev => data[b][dev][0] === 'yes');
+    el('left').textContent = a; el('right').textContent = b;
+    el('caption').textContent = a+' and '+b+' by device';
+    const isOne = g!=='all';
+    const fragment=document.createDocumentFragment();
+    for (const [group,items] of groups) {
+      const shown=items.filter(d=>!isOne||d===g);
+      if (!shown.length) continue;
+      const groupRow=make('tr',null,'group');
+      const head=make('th',group); head.colSpan=3; groupRow.append(head);
+      fragment.append(groupRow);
+      for (const dev of shown) {
+        fragment.append(rowFor(dev,a,b));
+        const notes=[];
+        for (const m of new Set([b,a])) {
+          const text=note(m,dev);
+          if (!text||notes.some(x=>x[1]===text)) continue;
+          if (isOne||data[m][dev][0]==='verify') notes.push([m,text]);
+        }
+        if (notes.length) {
+          const line=make('tr',null,'note'); const cell=make('td');cell.colSpan=3;
+          for (const [m,text] of notes) {
+            const p=make('p');
+            const both=a!==b && note(a,dev)===note(b,dev);
+            p.append(make('strong',(both?'Both models':m)+' · '),text);cell.append(p);
+          }
+          line.append(cell);fragment.append(line);
+        }
+      }
+    }
+    el('results').replaceChildren(fragment);
+    el('results').closest('div').scrollTop=0;
+    const extra=[];
+    if ([a,b].includes('Neo 2') && !isOne) extra.push('Neo 2 requires its Digital Transceiver for a remote or goggles. See source D.');
+    if ([a,b].includes('Avata 360')) extra.push('On Avata 360, RC 2, RC-N2 and RC-N3 cannot be used with goggles. The RC Pro 2 entry needs a firmware check. See source V.');
+    if (!isOne && [a,b].includes('Air 3S')) extra.push('For Air 3S, DJI lists RC Pro 2 in the release notes and remote specifications. Its FAQ omits this option. See sources A, P and F.');
+    if (!isOne && [a,b].some(m => groups[2][1].some(d=>data[m][d][0]==='yes'))) extra.push('Goggles can limit camera modes. Choose a headset to see pairing notes for each model.');
+    el('warnings').replaceChildren(...extra.map(text=>make('p',text)));
+    if (isOne) {
+      el('result').textContent=summary(a,b,g);
+      el('names').textContent=a===b?g+' on '+b+' · '+labels[data[b][g][0]]:a+' · '+labels[data[a][g][0]]+'  /  '+b+' · '+labels[data[b][g][0]];
+      el('focus').textContent=data[b][g][0]==='yes' && data[a][g][0]==='no' ? 'Check the label on your current device. DJI rules out this pairing with '+a+'.' : '';
+    } else {
+      el('result').textContent=a===b?b+' · '+common.length+' standard '+noun:common.length?common.length+' shared standard '+noun:'No shared standard controller confirmed';
+      el('names').textContent=common.length?common.join('  ·  '):'This check covers nine standard remotes. See FPV and motion devices separately.';
+      const allNo=groups[2][1].every(d=>data[b][d][0]==='no');
+      el('focus').textContent=allNo?b+' has no compatible goggles among the five checked.':headsets.length?'DJI lists '+headsets.join(', ')+' for '+b+'.':'The selected goggles table has no exact entry for '+b+'.';
+    }
+    const params = new URLSearchParams({from:slug(a),to:slug(b)});
+    if (isOne) params.set('gear',slug(g));
+    el('perma').href='#'+params.toString();
+  }
+  function readComparison(hash) {
+    const q=new URLSearchParams(hash.slice(1));
+    for(const [id,choices,defaultValue] of [['from',models,'Mini 4 Pro'],['to',models,'Mini 5 Pro'],['gear',allGear,'all']]) {
+      el(id).value=choices.find(v=>slug(v)===q.get(id))||defaultValue;
+    }
+    draw();
+  }
+  function isConfig(hash) {return /^#(from|to|gear)=/.test(hash);}
+  for(const id of ['from','to','gear']) el(id).addEventListener('change',draw);
+  el('swap').addEventListener('click',()=>{
+    const a=el('from').value;el('from').value=el('to').value;el('to').value=a;draw();
+  });
+  document.querySelectorAll('.preset').forEach(link=>link.addEventListener('click',e=>{
+    if(e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;
+    e.preventDefault();
+    readComparison(link.hash);
+    el('from').focus();
+    el('choices').scrollIntoView({block:'nearest'});
+  }));
+  window.addEventListener('hashchange',()=>{if(isConfig(location.hash))readComparison(location.hash);});
+  readComparison(isConfig(location.hash)?location.hash:'');
+  el('choices').hidden=false;
+})();
+</script>
+</body>
+</html>
